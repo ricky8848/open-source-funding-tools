@@ -30,3 +30,16 @@ MIT © ricky8848
 ---
 
 **Keywords**: open source funding, github sponsors tools, donation audit, open collective, liberapay, funding tracker,开源funding
+
+
+## 💝 支持这个项目 (Support This Project)
+
+如果这个项目帮到了你，欢迎扫码支持开发者：
+
+**支付宝 (Alipay):**
+![支付宝收款码](payment-qrcodes/alipay.png)
+
+**微信支付 (WeChat Pay):**
+![微信收款码](payment-qrcodes/wechat.png)
+
+*0% 平台手续费 - 直接支持开源开发者*
